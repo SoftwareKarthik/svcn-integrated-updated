@@ -1,0 +1,14 @@
+.catb { max-width: 880px; margin: 0 auto 40px; text-align: left; }
+.catb-back { display: inline-block; margin-bottom: 14px; font-weight: 600; color: #3b47b8; }
+.catb form { padding: 32px; background: #fff; border: 1px solid #e3e5f5; border-top: 5px solid #e8871e; border-radius: 14px; box-shadow: 0 16px 40px rgba(11,16,74,.08); }
+.catb h2 { font-size: 26px; font-weight: 600; margin-bottom: 4px; }
+.catb fieldset { display: grid; grid-template-columns: 1fr 1fr; gap: 16px 18px; margin: 24px 0 0; padding: 0; border: 0; }
+.catb legend { width: 100%; margin-bottom: 12px; padding-bottom: 6px; border-bottom: 2px solid #e3e5f5; font: 600 18px var(--font-head); color: #232a6e; }
+.catb label { display: flex; flex-direction: column; gap: 6px; font-size: 15px; color: #232a6e; font-weight: 500; }
+.catb .wide { grid-column: 1 / -1; }
+.catb input, .catb select, .catb textarea { width: 100%; padding: 11px 12px; border: 1px solid #cfd4ee; border-radius: 8px; background: #fff; font: inherit; font-size: 16px; color: #111; }
+.catb input:focus, .catb select:focus, .catb textarea:focus { outline: 2px solid #525fe1; outline-offset: 1px; }
+.catb button { margin-top: 24px; padding: 13px 28px; border: 0; border-radius: 8px; background: #525fe1; color: #fff; font: 600 16px var(--font-head); cursor: pointer; }
+.catb-status { margin: 12px 0 0; font-weight: 600; color: #232a6e; }
+@media (max-width: 620px) { .catb form { padding: 20px 14px; } .catb fieldset { grid-template-columns: 1fr; } }
+@media print { body * { visibility: hidden; } .catb form, .catb form * { visibility: visible; } .catb form { position: absolute; top: 0; left: 0; width: 100%; box-shadow: none; } .catb button, .catb-status { display: none; } }

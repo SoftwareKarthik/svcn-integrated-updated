@@ -1,0 +1,45 @@
+.adm { display: grid; grid-template-columns: 260px minmax(0, 1fr); gap: 32px; align-items: start; text-align: left; margin-bottom: 30px; }
+.adm-side { position: sticky; top: 200px; display: flex; flex-direction: column; gap: 16px; }
+.adm-side nav { display: flex; flex-direction: column; padding: 8px; background: #fff; border: 1px solid #e3e5f5; border-radius: 14px; }
+.adm-side nav button { padding: 10px 14px; border: 0; border-left: 3px solid transparent; background: none; text-align: left; font: 600 16px var(--font-head); color: #232a6e; cursor: pointer; }
+.adm-side nav button:hover, .adm-side nav button:focus-visible { border-left-color: #525fe1; background: #eef0fd; }
+.adm-help { padding: 18px; border-radius: 14px; background: #232a6e; color: #fff; }
+.adm-help h3 { color: #fff; font-size: 17px; font-weight: 600; margin-bottom: 8px; }
+.adm .adm-help a { display: flex; align-items: center; gap: 10px; padding: 4px 0; color: #fff; }
+.adm section { margin-bottom: 40px; scroll-margin-top: 200px; }
+.adm h2 { font-size: 24px; line-height: 32px; font-weight: 600; margin-bottom: 14px; }
+.adm h4 { font-size: 17px; font-weight: 600; margin: 0 0 6px; }
+.adm p { margin: 0 0 12px; }
+.adm ul { margin: 0; padding-left: 20px; list-style: disc; }
+.adm-fees { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.adm-fees article { display: flex; flex-direction: column; align-items: flex-start; padding: 22px; background: #fff; border: 1px solid #e3e5f5; border-top: 4px solid #e8871e; border-radius: 14px; box-shadow: 0 10px 26px rgba(11,16,74,.06); }
+.adm-fees span { font: 600 17px var(--font-head); color: #3b47b8; }
+.adm-fees strong { font: 700 34px/44px var(--font-head); color: #0b104a; }
+.adm-fees small { font-size: 14px; color: #6b7194; margin-bottom: 14px; }
+.adm-fees button, .adm .adm-banner a { padding: 10px 18px; border: 0; border-radius: 8px; background: #525fe1; color: #fff; font: 600 15px var(--font-head); cursor: pointer; }
+.adm-tabs { display: flex; flex-wrap: wrap; gap: 4px; margin-bottom: 12px; border-bottom: 2px solid #e3e5f5; }
+.adm-tabs button { padding: 10px 18px; margin-bottom: -2px; border: 0; border-bottom: 3px solid transparent; background: none; font: 600 16px var(--font-head); color: #6b7194; cursor: pointer; }
+.adm-tabs button[aria-selected="true"] { color: #232a6e; border-bottom-color: #525fe1; }
+.adm-card { padding: 24px; background: #fff; border: 1px solid #e3e5f5; border-radius: 14px; }
+.adm-table { overflow-x: auto; background: #fff; border: 1px solid #e3e5f5; border-radius: 14px; }
+.adm-table table { width: 100%; border-collapse: collapse; font-size: 16px; line-height: 23px; }
+.adm-table th { background: #232a6e; color: #fff; font: 600 15px var(--font-head); text-align: left; }
+.adm-table th, .adm-table td { padding: 11px 16px; }
+.adm-table th + th, .adm-table td + td { width: 110px; text-align: center; }
+.adm-table tbody tr:nth-child(even) { background: #f3f4fc; }
+.adm-banner { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; padding: 22px 24px; border-radius: 14px; background: #eef0fd; border: 1px solid #d5daf0; }
+.adm-banner p { flex: 1 1 320px; margin: 0; }
+.adm-docs { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 0; padding: 0; list-style: none; counter-reset: doc; }
+.adm-docs li { counter-increment: doc; display: flex; align-items: center; gap: 14px; padding: 14px 16px; background: #fff; border: 1px solid #e3e5f5; border-radius: 12px; font-size: 16px; line-height: 23px; }
+.adm-docs li::before { content: counter(doc); flex: none; display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: #525fe1; color: #fff; font: 600 14px var(--font-head); }
+.adm-viewer { width: min(960px, 94vw); height: 90vh; margin: auto; padding: 0; border: 0; border-radius: 14px; overflow: hidden; }
+.adm-viewer[open] { display: flex; flex-direction: column; }
+.adm-viewer::backdrop { background: rgba(11,16,74,.7); }
+.adm-viewer header { display: flex; align-items: center; gap: 16px; padding: 12px 18px; background: #232a6e; color: #fff; }
+.adm-viewer header strong { margin-right: auto; }
+.adm-viewer header a { color: #fff; text-decoration: underline; }
+.adm-viewer header button { padding: 6px 14px; border: 0; border-radius: 6px; background: #fff; color: #232a6e; font-weight: 600; cursor: pointer; }
+.adm-viewer iframe { flex: 1; width: 100%; border: 0; }
+@media (max-width: 960px) { .adm { grid-template-columns: minmax(0, 1fr); } .adm-side { position: static; } .adm-side nav { flex-direction: row; flex-wrap: wrap; } }
+@media (max-width: 620px) { .adm-fees, .adm-docs { grid-template-columns: 1fr; } }
+.adm-viewer .adm-missing { padding: 30px; }

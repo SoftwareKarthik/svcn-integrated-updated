@@ -1,0 +1,20 @@
+.px-section { margin-bottom: 46px; text-align: left; }
+.px-section > header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 18px; padding-bottom: 12px; border-bottom: 1px solid #dfe2f4; }
+.px-section h2 { margin: 0; font-size: 26px; line-height: 34px; font-weight: 600; }
+.px-news { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(320px, 100%), 1fr)); gap: 18px; }
+.px-news > a { display: flex; flex-direction: column; align-items: flex-start; padding: 24px; background: #fff; border: 1px solid #e3e5f5; border-radius: 12px; color: inherit; }
+.px-news > a:hover, .px-news > a:focus-visible { border-color: #525fe1; box-shadow: 0 14px 30px rgba(11,16,74,.12); }
+.px-news time { margin-bottom: 10px; padding: 2px 10px; border-radius: 5px; background: #eef0fd; color: #3b47b8; font: 600 13px/20px var(--font-head); }
+.px-news h3 { margin: 0 0 8px; font-size: 19px; line-height: 27px; font-weight: 600; }
+.px-news p { margin: 0 0 14px; font-size: 16px; line-height: 25px; }
+.px-news span { margin-top: auto; font: 600 15px var(--font-head); color: #3b47b8; }
+.px-steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 14px; margin: 0; padding: 0; list-style: none; counter-reset: step; }
+.px-steps li { counter-increment: step; padding: 18px; background: #fff; border: 1px solid #e3e5f5; border-radius: 12px; }
+.px-steps li::before { content: counter(step, decimal-leading-zero); display: block; margin-bottom: 8px; color: #b98a2c; font: 700 24px var(--font-head); }
+.px-list { margin: 0; padding-left: 22px; list-style: disc; }
+.px-list li { margin-bottom: 8px; }
+.px-map { width: 100%; height: 380px; border: 0; border-radius: 14px; }
+
+/* Compact page header: the college name already sits in the navigation bar */
+.portal-page-shell .gallery-hero .gallery-brand { display: none; }
+.portal-page-shell .gallery-hero h1 { margin-top: 0; padding-top: 0; border: 0; }

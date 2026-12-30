@@ -1,0 +1,84 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&display=swap");
+
+.home-hero {
+  position: relative;
+  height: calc(100svh - var(--nav-h) - var(--announcement-ticker-height));
+  min-height: 460px;
+  max-height: 820px;
+  margin-top: var(--nav-h);
+  overflow: hidden;
+  isolation: isolate;
+  background: var(--navy);
+}
+.home-hero-video {
+  position: absolute;
+  z-index: -2;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+.home-hero::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(12,20,42,.12) 0%, rgba(12,20,42,.08) 38%, rgba(16,24,48,.42) 70%, rgba(16,24,48,.78) 100%);
+  pointer-events: none;
+}
+.home-hero-actions {
+  position: absolute;
+  z-index: 2;
+  top: 16px;
+  right: clamp(16px, 5vw, 96px);
+  display: flex;
+  gap: 10px;
+}
+.home-hero-actions a {
+  min-width: 150px;
+  padding: 12px 22px;
+  border: 2px solid #fff;
+  border-radius: 4px;
+  background: #2f4596;
+  color: #fff;
+  font: 600 14px var(--font-head);
+  text-align: center;
+  text-transform: uppercase;
+  box-shadow: 0 8px 20px rgba(0,0,0,.2);
+}
+.home-hero-actions a.is-apply { background: #e8871e; }
+.home-hero-actions a:hover, .home-hero-actions a:focus-visible { filter: brightness(1.12); }
+.home-hero-caption {
+  position: absolute;
+  z-index: 1;
+  left: clamp(20px, 5vw, 96px);
+  bottom: clamp(40px, 9vh, 90px);
+  max-width: min(900px, calc(100% - 180px));
+  animation: hero-caption .7s ease both;
+}
+.home-hero-caption p, .home-hero-caption h1 { text-shadow: 0 2px 14px rgba(10,16,36,.65); }
+.home-hero-caption p {
+  margin: 0 0 12px;
+  color: #fff;
+  font: 700 clamp(13px, 1.4vw, 20px)/1.4 var(--font-head);
+  letter-spacing: .04em;
+  text-transform: uppercase;
+}
+.home-hero-caption h1 {
+  color: #fff;
+  font: 700 clamp(32px, 4.6vw, 68px)/1.18 "Playfair Display", Georgia, serif;
+  text-wrap: balance;
+}
+@keyframes hero-caption { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+
+@media (max-width: 700px) {
+  .home-hero { height: 72svh; min-height: 500px; }
+  .home-hero-video { object-position: center; }
+  .home-hero-actions { left: 16px; right: 16px; }
+  .home-hero-actions a { flex: 1; min-width: 0; }
+  .home-hero-caption { max-width: calc(100% - 40px); bottom: 42px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .home-hero-caption { animation: none; }
+}

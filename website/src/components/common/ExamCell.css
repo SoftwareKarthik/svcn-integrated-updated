@@ -1,0 +1,15 @@
+.exam { text-align: left; }
+.exam section { margin-bottom: 40px; }
+.exam h2 { font-size: 28px; line-height: 36px; font-weight: 600; margin-bottom: 12px; }
+.exam h3 { font-size: 19px; font-weight: 600; margin-bottom: 8px; }
+.exam p { margin: 0 0 18px; }
+.exam-groups { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.exam-card { padding: 22px; background: #fff; border: 1px solid #e3e5f5; border-top: 4px solid #525fe1; border-radius: 14px; }
+.exam-card ul { margin: 0; padding-left: 20px; list-style: disc; }
+.exam-card li { margin-bottom: 8px; }
+.exam-table { overflow-x: auto; background: #fff; border: 1px solid #e3e5f5; border-radius: 14px; }
+.exam-table table { width: 100%; min-width: 760px; border-collapse: collapse; font-size: 16px; line-height: 23px; }
+.exam-table th { background: #232a6e; color: #fff; font: 600 15px var(--font-head); text-align: left; }
+.exam-table th, .exam-table td { padding: 11px 14px; }
+.exam-table tbody tr:nth-child(even) { background: #f3f4fc; }
+@media (max-width: 760px) { .exam-groups { grid-template-columns: 1fr; } }

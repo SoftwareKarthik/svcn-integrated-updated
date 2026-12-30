@@ -1,0 +1,27 @@
+.svcn-home-slideshow {
+  position: relative;
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
+  background: var(--navy);
+}
+
+.svcn-home-slideshow img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity 650ms ease;
+}
+
+.svcn-home-slideshow img.is-current {
+  opacity: 1;
+}
+
+
+
+@media (prefers-reduced-motion: reduce) {
+  .svcn-home-slideshow img { transition: none; }
+}

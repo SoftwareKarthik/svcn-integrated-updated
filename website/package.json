@@ -1,0 +1,28 @@
+{
+  "name": "college-student-portal-home",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "prebuild": "node scripts/get-pdfs.mjs",
+    "build": "vite build",
+    "preview": "vite preview",
+    "build:all": "npm run build && npm --prefix ../svcn-erp/frontend run build && node scripts/copy-erp.mjs",
+    "test": "node --test tests/integration.test.mjs"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-icons": "^5.3.0",
+    "react-router-dom": "^6.26.2"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^5.4.8"
+  },
+  "overrides": {
+    "rollup": "npm:@rollup/wasm-node@4.24.0",
+    "esbuild": "npm:esbuild-wasm@0.21.5"
+  }
+}

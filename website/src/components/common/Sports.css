@@ -1,0 +1,33 @@
+.sp { text-align: left; }
+.sp section { margin-bottom: 52px; scroll-margin-top: 200px; }
+.sp h2 { font-size: 28px; line-height: 36px; font-weight: 600; margin-bottom: 18px; }
+.sp h3 { font-size: 19px; font-weight: 600; margin-bottom: 10px; }
+.sp p { margin: 0 0 14px; }
+.sp-nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-bottom: 36px; }
+.sp-nav button { padding: 9px 18px; border: 1px solid #d5daf0; border-radius: 8px; background: #fff; font: 600 15px var(--font-head); color: #232a6e; cursor: pointer; }
+.sp-nav button:hover, .sp-nav button:focus-visible { background: #525fe1; border-color: #525fe1; color: #fff; }
+.sp-intro { display: grid; grid-template-columns: 1fr 1fr; gap: 36px; align-items: center; }
+.sp-intro img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 14px; }
+.sp-three { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.sp-two, .sp-times { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.sp-card { padding: 22px; background: #fff; border: 1px solid #e3e5f5; border-radius: 14px; }
+.sp-card p { margin: 0; }
+.sp-card ul { margin: 0; padding-left: 20px; list-style: disc; }
+.sp-card li { margin-bottom: 8px; }
+.sp-times { margin-bottom: 20px; }
+.sp-times div { padding: 18px 22px; border-radius: 14px; background: #232a6e; color: #fff; }
+.sp-times span { display: block; font-size: 15px; color: #c9ccf0; }
+.sp-times strong { font: 600 24px/34px var(--font-head); }
+.sp-table { overflow-x: auto; background: #fff; border: 1px solid #e3e5f5; border-radius: 14px; }
+.sp-table table { width: 100%; border-collapse: collapse; font-size: 16px; }
+.sp-table th { background: #232a6e; color: #fff; font: 600 15px var(--font-head); text-align: left; }
+.sp-table th, .sp-table td { padding: 11px 18px; }
+.sp-table tbody tr:nth-child(even) { background: #f3f4fc; }
+.sp-sub { margin-top: 22px; }
+.sp-chips { display: flex; flex-wrap: wrap; gap: 10px; margin: 0; padding: 0; list-style: none; }
+.sp-chips li { padding: 8px 16px; background: #fff; border: 1px solid #d5daf0; border-radius: 8px; }
+.sp-gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); gap: 18px; }
+.sp-gallery figure { margin: 0; overflow: hidden; background: #fff; border: 1px solid #e3e5f5; border-radius: 12px; }
+.sp-gallery img { display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
+.sp-gallery figcaption { padding: 10px 14px; font-size: 15px; color: #232a6e; }
+@media (max-width: 800px) { .sp-intro, .sp-three, .sp-two, .sp-times { grid-template-columns: 1fr; } }

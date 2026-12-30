@@ -1,0 +1,20 @@
+.site-footer { background: #eef1f8; color: #4a546e; border-top: 3px solid #e8871e; font-size: 16px; line-height: 26px; }
+.sfx-brand { display: flex; align-items: center; flex-wrap: wrap; gap: 18px; padding: 34px 0; border-bottom: 1px solid #d9deea; }
+.sfx-brand img { width: 72px; height: auto; padding: 6px; border-radius: 50%; background: #fff; box-shadow: 0 4px 14px rgba(11,16,74,.1); }
+.sfx-brand > div { flex: 1 1 300px; }
+.sfx-brand strong { display: block; color: var(--navy); font: 600 24px/32px var(--font-head); }
+.site-footer .sfx-cta { padding: 12px 22px; border-radius: 6px; background: #e8871e; color: #fff; font-weight: 600; }
+.site-footer .sfx-cta:hover, .site-footer .sfx-cta:focus-visible { background: var(--primary); color: #fff; }
+.sfx-grid { display: grid; grid-template-columns: 1.1fr .9fr 1.1fr 1.3fr; gap: 36px; padding: 40px 0; }
+.sfx-grid h4 { margin-bottom: 16px; color: var(--navy); font-size: 18px; font-weight: 600; }
+.sfx-grid p { margin: 0 0 14px; }
+.sfx-grid ul { margin: 0; padding: 0; list-style: none; }
+.sfx-grid li { margin-bottom: 8px; }
+.site-footer a { color: #4a546e; }
+.site-footer a:hover, .site-footer a:focus-visible { color: #c66a0b; }
+.sfx-grid address { font-style: normal; }
+.sfx-grid address p { display: flex; gap: 12px; }
+.sfx-grid address svg { flex: none; margin-top: 5px; color: #e8871e; }
+.sfx-bottom { padding: 18px 0; background: #e4e8f3; text-align: center; font-size: 15px; }
+@media (max-width: 1000px) { .sfx-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .sfx-grid { grid-template-columns: 1fr; } }

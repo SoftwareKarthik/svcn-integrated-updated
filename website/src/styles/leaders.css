@@ -1,0 +1,20 @@
+@property --spin { syntax: "<angle>"; inherits: false; initial-value: 0deg; }
+.leaders { margin-bottom: 56px; }
+.leaders > h2 { text-align: center; font-size: clamp(28px, 3vw, 38px); margin-bottom: 30px; }
+.leader { display: grid; grid-template-columns: 340px 1fr; gap: 28px; margin-bottom: 32px; perspective: 1100px; }
+.leader-person, .leader-message { background: #fff; border-radius: 18px; box-shadow: 0 16px 40px rgba(11,16,74,.12); transition: transform .4s, box-shadow .4s; }
+.leader-person:hover { transform: translateY(-6px) rotateY(5deg); box-shadow: 0 26px 55px rgba(11,16,74,.22); }
+.leader-message:hover { transform: translateY(-6px); box-shadow: 0 26px 55px rgba(11,16,74,.18); }
+.leader-person { display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 34px 22px; text-align: center; transform-style: preserve-3d; }
+.leader-frame { width: 214px; height: 290px; padding: 7px; border-radius: 20px; margin-bottom: 20px; transform: translateZ(35px); box-shadow: 0 18px 30px rgba(11,16,74,.3);
+  background: conic-gradient(from var(--spin), #0b104a, #e8871e, #fff3cf, #5260e0, #0b104a, #e8871e, #0b104a); animation: leader-spin 4s linear infinite; }
+.leader-frame img { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: 14px; border: 3px solid #fff; }
+.leader-person h3 { font-size: 23px; }
+.leader-person span { margin-top: 6px; color: #8a6414; font-weight: 700; }
+.leader-message { padding: 34px 40px; border-top: 4px solid #e8871e; }
+.leader-message h4 { font-size: 20px; margin-bottom: 14px; }
+.leader-message p { line-height: 1.8; margin-bottom: 12px; }
+.leader-message strong { display: block; margin-top: 18px; text-align: center; color: #8a6414; font-size: 18px; text-transform: uppercase; letter-spacing: .06em; }
+@keyframes leader-spin { to { --spin: 360deg; } }
+@media (max-width: 800px) { .leader { grid-template-columns: 1fr; } .leader-message { padding: 26px 20px; } }
+@media (prefers-reduced-motion: reduce) { .leader-frame { animation: none; } .leader-person, .leader-message { transition: none; } }

@@ -1,0 +1,18 @@
+.cal { display: flex; flex-direction: column; gap: 12px; margin-bottom: 40px; text-align: left; }
+.cal details { background: #fff; border: 1px solid #e3e5f5; border-radius: 12px; overflow: hidden; }
+.cal summary { display: flex; justify-content: space-between; padding: 16px 22px; font: 600 18px var(--font-head); color: #232a6e; cursor: pointer; list-style: none; }
+.cal summary::-webkit-details-marker { display: none; }
+.cal summary::after { content: "+"; font-size: 22px; line-height: 20px; }
+.cal details[open] summary { background: #eef0fd; }
+.cal details[open] summary::after { content: "−"; }
+.cal-body { padding: 6px 18px 18px; }
+.cal-table { margin-top: 12px; overflow-x: auto; }
+.cal h3 { font-size: 17px; font-weight: 600; margin-bottom: 8px; }
+.cal table { width: 100%; min-width: 520px; border-collapse: collapse; font-size: 16px; line-height: 23px; }
+.cal th { background: #232a6e; color: #fff; font: 600 15px var(--font-head); text-align: left; }
+.cal th, .cal td { padding: 10px 14px; }
+.cal th:first-child, .cal td:first-child { width: 80px; }
+.cal th:last-child, .cal td:last-child { width: 140px; }
+.cal td span { color: #6b7194; font-size: 14px; }
+.cal td a { color: #3b47b8; font-weight: 600; }
+.cal tbody tr:nth-child(even) { background: #f3f4fc; }

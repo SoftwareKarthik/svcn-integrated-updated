@@ -1,0 +1,16 @@
+.com { display: grid; grid-template-columns: 290px minmax(0, 1fr); gap: 24px; align-items: start; margin-bottom: 40px; text-align: left; }
+.com-list { display: flex; flex-direction: column; gap: 4px; padding: 10px; background: #fff; border: 1px solid #e3e5f5; border-radius: 14px; }
+.com-list button { padding: 11px 14px; border: 0; border-radius: 8px; background: none; text-align: left; font: 600 16px/22px var(--font-head); color: #232a6e; cursor: pointer; }
+.com-list button:hover { background: #eef0ff; }
+.com-list button[aria-selected="true"] { background: #525fe1; color: #fff; }
+.com-panel { padding: 28px; background: #fff; border: 1px solid #e3e5f5; border-radius: 14px; scroll-margin-top: 200px; }
+.com-panel h2 { font-size: 26px; font-weight: 600; margin-bottom: 18px; }
+.com-panel h3 { margin: 18px 0 10px; padding: 7px 12px; border-radius: 6px; background: #eef0fd; font-size: 17px; }
+.com-panel ol { margin: 0; padding-left: 24px; list-style: decimal; }
+.com-panel li { margin-bottom: 7px; }
+.com-table { overflow-x: auto; }
+.com-table table { width: 100%; border-collapse: collapse; font-size: 16px; line-height: 23px; }
+.com-table th { background: #232a6e; color: #fff; font: 600 15px var(--font-head); text-align: left; }
+.com-table th, .com-table td { padding: 10px 12px; }
+.com-table tbody tr:nth-child(even) { background: #f3f4fc; }
+@media (max-width: 860px) { .com { grid-template-columns: minmax(0, 1fr); } .com-list { flex-direction: row; overflow-x: auto; } .com-list button { flex: none; } .com-panel { padding: 18px 14px; } .com-table table { min-width: 560px; } }

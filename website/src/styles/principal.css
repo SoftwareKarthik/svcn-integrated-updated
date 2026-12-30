@@ -1,0 +1,17 @@
+.container.principal-body { padding-top: 56px; padding-bottom: 72px; }
+.principal-card { display: grid; grid-template-columns: 320px 1fr; background: #fff; border-radius: 16px; overflow: hidden; box-shadow: 0 14px 40px rgba(11,16,74,.1); }
+.principal-card aside { text-align: center; padding: 40px 28px; background: #f0f1fb; border-top: 5px solid #e8871e; }
+.principal-card img { display: block; width: 210px; height: 210px; margin: 0 auto 22px; border-radius: 50%; object-fit: cover; object-position: top; border: 5px solid #fff; outline: 4px solid #e8871e; }
+.principal-card h2 { font-size: 22px; }
+.principal-degree { color: #8a6414; font-weight: 700; margin: 4px 0 8px; }
+.principal-card article { padding: 40px 44px; }
+.principal-card article h3 { font-size: 26px; margin-bottom: 18px; padding-bottom: 12px; border-bottom: 1px solid #e4e6f5; }
+.principal-card article p { line-height: 1.8; margin-bottom: 14px; }
+.principal-profile { display: grid; grid-template-columns: 1fr 1fr; margin-top: 32px; border-radius: 16px; overflow: hidden; background: linear-gradient(135deg, #0b104a, #232a6e); color: #fff; box-shadow: 0 14px 40px rgba(11,16,74,.18); }
+.principal-profile section { padding: 34px 40px; }
+.principal-profile section + section { border-left: 1px solid rgba(255,255,255,.15); }
+.principal-profile h3 { color: #f0c36a; font-size: 14px; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 18px; }
+.principal-profile ul { display: flex; flex-wrap: wrap; gap: 10px; padding: 0; list-style: none; }
+.principal-profile li { padding: 9px 16px; border: 1px solid rgba(255,255,255,.25); border-radius: 8px; }
+@media (max-width: 800px) { .principal-profile { grid-template-columns: 1fr; } .principal-profile section + section { border-left: 0; border-top: 1px solid rgba(255,255,255,.15); } }
+@media (max-width: 800px) { .principal-card { grid-template-columns: 1fr; } .principal-card article { padding: 28px 22px; } }

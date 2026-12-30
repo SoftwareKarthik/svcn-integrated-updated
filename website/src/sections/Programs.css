@@ -1,0 +1,17 @@
+.interest { background: #fff; }
+.interest > .container { display: grid; grid-template-columns: 320px minmax(0, 1fr); gap: 48px; align-items: start; }
+.interest-label { color: #e8871e; font: 600 15px var(--font-head); letter-spacing: .12em; text-transform: uppercase; }
+.interest h2 { margin: 8px 0 12px; font-size: clamp(30px, 3vw, 42px); line-height: 1.18; font-weight: 600; }
+.interest-intro p { color: #67718a; }
+.interest-cta { display: inline-block; margin-top: 24px; padding: 13px 28px; border-radius: 40px; background: var(--primary); color: #fff; font: 500 16px var(--font-head); box-shadow: 0 8px 18px rgba(31,43,77,.18); }
+.interest-cta:hover, .interest-cta:focus-visible { background: #e8871e; color: #fff; }
+.interest-panel { border: 1px solid #e4e7f0; border-radius: 16px; overflow: hidden; box-shadow: 0 14px 36px rgba(31,43,77,.07); }
+.interest-tabs { display: flex; overflow-x: auto; background: #f3f5fa; border-bottom: 1px solid #e4e7f0; }
+.interest-tabs button { flex: 1; padding: 17px 16px 14px; border: 0; border-bottom: 3px solid transparent; background: none; color: #4a5060; font: 600 15px var(--font-head); text-transform: uppercase; cursor: pointer; }
+.interest-tabs button[aria-selected="true"] { background: #fff; border-bottom-color: #e8871e; color: var(--primary); }
+.interest ul.interest-list { display: grid; grid-template-columns: 1fr 1fr; align-content: start; column-gap: 32px; min-height: 384px; margin: 0; padding: 12px 24px 20px; list-style: none; }
+.interest-list a { display: flex; align-items: center; justify-content: space-between; gap: 12px; height: 100%; max-height: 62px; min-height: 50px; padding: 8px 4px; border-bottom: 1px solid #eef0f6; color: #1f2333; font: 500 15px/21px var(--font-head); }
+.interest-list svg { flex: none; width: 11px; height: 11px; color: #b4bacd; }
+.interest-list a:hover, .interest-list a:focus-visible, .interest-list a:hover svg { color: #e8871e; }
+@media (max-width: 1000px) { .interest > .container { grid-template-columns: 1fr; gap: 28px; } }
+@media (max-width: 700px) { .interest ul.interest-list { grid-template-columns: 1fr; min-height: 0; padding-inline: 16px; } .interest-tabs button { flex: 1 0 auto; padding-inline: 12px; font-size: 13px; } }
