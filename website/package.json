@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "prebuild": "node scripts/get-pdfs.mjs",
+
     "build": "vite build",
     "preview": "vite preview",
     "build:all": "npm run build && npm --prefix ../svcn-erp/frontend run build && node scripts/copy-erp.mjs",
